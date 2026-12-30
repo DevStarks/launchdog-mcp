@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.launchdog/maker",
+  "description": "Product launch platform over MCP: your AI agent drafts, checks and books your launch week.",
+  "title": "Launchdog",
+  "version": "1.0.1",
+  "websiteUrl": "https://launchdog.dev/docs/mcp",
+  "icons": [
+    {
+      "src": "https://launchdog.dev/launchdog-apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://launchdog.dev/launchdog-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://launchdog.dev/mcp"
+    }
+  ]
+}
