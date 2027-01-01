@@ -101,8 +101,8 @@ Every argument and error code is in the [MCP reference](https://launchdog.dev/do
 | Launch | Price | What it needs |
 | --- | --- | --- |
 | Free | $0 | The Launchdog badge on your home page, booked at least 7 days out |
-| Launch | $9 | Nothing on your site; pick any open week |
-| Featured | $29 | Nothing on your site; adds a sponsored spot that week |
+| Launch | $19 | Nothing on your site; pick any open week |
+| Featured | $49 | Nothing on your site; adds a sponsored spot that week |
 
 Current prices are at [launchdog.dev/pricing](https://launchdog.dev/pricing).
 
